@@ -60,36 +60,36 @@ Metrics:
 
 ### R²
 
-| Метод | Train | Test |
+| Method | Train | Test |
 | :--- | :---: | :---: |
-| Trapezoidal method | 0.93 | 0.93 |
-| Simpson’s method | 0.93 | 0.93 |
+| Trapezoidal | 0.93 | 0.93 |
+| Simpson’s | 0.93 | 0.93 |
 | PCA | 0.95 | 0.98 |
 | PLS | 0.97 | 0.98 |
 
 ### MAE
 
-| Метод | Train | Test |
+| Method | Train | Test |
 | :--- | :---: | :---: |
-| Trapezoidal method | 0.40 | 0.47 |
-| Simpson’s method | 0.40 | 0.47 |
+| Trapezoidal | 0.40 | 0.47 |
+| Simpson’s | 0.40 | 0.47 |
 | PCA | 0.34 | 0.25 |
 | PLS | 0.23 | 0.24 |
 
 ### MSE
 
-| Метод | Train | Test |
+| Method | Train | Test |
 | :--- | :---: | :---: |
-| Trapezoidal method | 0.24 | 0.38 |
-| Simpson’s method | 0.24 | 0.38 |
+| Trapezoidal | 0.24 | 0.38 |
+| Simpson’s | 0.24 | 0.38 |
 | PCA | 0.17 | 0.08 |
 | PLS | 0.09 | 0.11 |
 
 ### RMSE
 
-| Метод | Train | Test |
+| Method | Train | Test |
 | :--- | :---: | :---: |
-| Trapezoidal method | 0.49 | 0.61 |
-| Simpson’s method | 0.49 | 0.62 |
+| Trapezoidal | 0.49 | 0.61 |
+| Simpson’s | 0.49 | 0.62 |
 | PCA | 0.41 | 0.29 |
 | PLS | 0.30 | 0.33 |
