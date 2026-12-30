@@ -1,6 +1,7 @@
 # Determination-of-the-octane-number-of-gasoline
-Developing a machine learning model for predicting the octane number of gasoline/Создание модели машинного обучения для прогнозирования октанового числа бензина
+Developing a machine learning model for predicting the octane number of gasoline/Создание модели машинного обучения для прогнозирования октанового числа бензина.
 
+##Ru
 В данном проекте была смоделирована модель линейной регрессии для предсказания октановго числа бензина по его спектру. Данные, представляющие собой спектры бензинов с разными октановыми числами в среднем ИК диапазоне(1100-1550 нм), являются объединением датасета от CAMO Software и датасета импортированного из бибилиотеки pls в R. Они взяты из репозитория на github: https://github.com/gustavovelascoh/octane-NIR/tree/master .
 
 В датасете от CAMO Software имеются аномальные данные: в 6 образцов бензина добавлен алкоголь. Информация об аномальных данных получена из репозитория: https://github.com/mlesnoff/JchemoData.jl .
@@ -47,7 +48,7 @@ Developing a machine learning model for predicting the octane number of gasoline
 | PCA | 0.41 | 0.29 |
 | PLS | 0.30 | 0.33 |
 
-
+##En
 In this project, a linear regression model was developed to predict the octane number of gasoline based on its spectrum. The data—consisting of gasoline spectra with varying octane numbers in the near-infrared (NIR) range (1100–1550 nm) combine a dataset from CAMO Software with a dataset imported from the pls library in R. These data were sourced from a GitHub repository: //github.com/gustavovelascoh/octane-NIR/tree/master .
 
 The dataset from CAMO Software contains anomalous data: alcohol has been added to 6 of the gasoline samples. Information regarding these anomalies was obtained from the repository: https://github.com/mlesnoff/JchemoData.jl .
